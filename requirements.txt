@@ -1,8 +1,7 @@
 streamlit
-numpy
 pandas
-matplotlib
-joblib
+numpy
 scikit-learn
-shap
+joblib
 openpyxl
+catboost
