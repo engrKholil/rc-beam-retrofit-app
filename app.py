@@ -68,7 +68,7 @@ APP_SUBTITLE = (
 # DEPLOYMENT MODEL DIRECTORY
 # ============================================================
 
-MODEL_DIR = "Deployment_Models"
+MODEL_DIR = ""
 
 
 # ============================================================
